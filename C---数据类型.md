@@ -14,7 +14,8 @@
 |布尔型|bool|true/false|1字节|true、false|
 |字符型|char|存储一个字符|1字节|
 |宽字符型|wchar_t|存储一个字符|2字节|0-65535|
-|无类型|void|空,无类型||n/a|
+|无类型|void|空,无类型||n/a|  
+
 一些基本类型可以使用一个或多个类型修饰符进行修饰：signed，unsigned，short，long。  
 注：signed有符号的和unsigned无符号的中的符号指的是负号，如果是signed则存储的数据可以是负值，而unsigned则不能是负值，但是他们的区间长度是一样的。
 ### 数据类型的大小
