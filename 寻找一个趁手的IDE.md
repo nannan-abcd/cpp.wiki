@@ -1,5 +1,5 @@
 # IDE与文本编辑器
-学习编程时，我们一定要找一个顺手的ide。「IDE」全称「集成开发环境」，Integrated Development Environment。 「IDE」包含代码开发，编译，链接，调试工具，大大提高效率。在编辑代码时，除了上节中所述的行号与代码高亮功能，「IDE」还提供代码自动格式化，自动补全等其它功能。
+学习编程时，我们一定要找一个趁手的ide。「IDE」全称「集成开发环境」，Integrated Development Environment。 「IDE」包含代码开发，编译，链接，调试工具，大大提高效率。在编辑代码时，除了上节中所述的行号与代码高亮功能，「IDE」还提供代码自动格式化，自动补全等其它功能。
 下面推荐几个IDE。
 ## visual studio
 在windows环境下，你可以安装visual studio。<https://visualstudio.microsoft.com/zh-hans/>
